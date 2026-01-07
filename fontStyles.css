@@ -1,0 +1,62 @@
+/* Recoleta Thin */
+@font-face {
+  font-family: "Recoleta";
+  src: url("./fonts/Recoleta/Recoleta Thin.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Recoleta Light */
+@font-face {
+  font-family: "Recoleta";
+  src: url("./fonts/Recoleta/Recoleta Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Recoleta Regular */
+@font-face {
+  font-family: "Recoleta";
+  src: url("./fonts/Recoleta/Recoleta Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Recoleta Medium */
+@font-face {
+  font-family: "Recoleta";
+  src: url("./fonts/Recoleta/Recoleta Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Recoleta SemiBold */
+@font-face {
+  font-family: "Recoleta";
+  src: url("./fonts/Recoleta/Recoleta SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Recoleta Bold */
+@font-face {
+  font-family: "Recoleta";
+  src: url("./fonts/Recoleta/Recoleta Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Recoleta Black */
+@font-face {
+  font-family: "Recoleta";
+  src: url("./fonts/Recoleta/Recoleta Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
