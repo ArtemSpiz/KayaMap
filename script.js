@@ -79,7 +79,7 @@ function addMarker(item) {
     let lng = item.coordinates.lng;
 
     if (window.innerWidth < 768) {
-      lat -= 0.01;
+      lat -= 0.007;
     }
 
     map.flyTo([lat, lng], 16, {
@@ -115,7 +115,7 @@ function flyToPlace(item) {
   let lat = item.coordinates.lat;
 
   if (window.innerWidth < 768) {
-    lat -= 0.01;
+    lat -= 0.007;
   }
 
   map.flyTo([item.coordinates.lat, item.coordinates.lng], 16, {
