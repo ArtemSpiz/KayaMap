@@ -75,7 +75,14 @@ function addMarker(item) {
   marker.bindPopup(popupContent);
 
   marker.on("click", () => {
-    map.flyTo([item.coordinates.lat, item.coordinates.lng], 16, {
+    let lat = item.coordinates.lat;
+    let lng = item.coordinates.lng;
+
+    if (window.innerWidth < 768) {
+      lat -= 0.002;
+    }
+
+    map.flyTo([lat, lng], 16, {
       duration: 1.2,
     });
     marker.openPopup();
@@ -104,6 +111,12 @@ function flyToPlace(item) {
   }
 
   if (!item.marker) return;
+
+  let lat = item.coordinates.lat;
+
+  if (window.innerWidth < 768) {
+    lat -= 0.002;
+  }
 
   map.flyTo([item.coordinates.lat, item.coordinates.lng], 16, {
     duration: 1.5,
