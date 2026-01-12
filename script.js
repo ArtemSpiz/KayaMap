@@ -2,6 +2,7 @@ import { SidebarTypes } from "./sidebarData.js";
 
 const sidebarWrapper = document.querySelector(".sidebarWrapper");
 const mapWrapper = document.querySelector(".mapWrapper");
+let activeTypeTitle = SidebarTypes[0].title;
 
 let map;
 let markers = {};
@@ -43,6 +44,8 @@ function addMarkersForType(typeIndex) {
   markers = {};
 
   const type = SidebarTypes[typeIndex];
+  activeTypeTitle = type.title;
+
   type.subtitles.forEach((item) => {
     if (item.coordinates) {
       addMarker(item);
@@ -82,9 +85,12 @@ function addMarker(item) {
       lat -= 0.007;
     }
 
-    map.flyTo([lat, lng], 16, {
+    const zoomLevel = activeTypeTitle === "Food & Dining" ? 19 : 16;
+
+    map.flyTo([lat, lng], zoomLevel, {
       duration: 1.2,
     });
+
     marker.openPopup();
 
     document.querySelectorAll(".sidebarSubtitle a").forEach((a) => {
@@ -118,7 +124,9 @@ function flyToPlace(item) {
     lat -= 0.007;
   }
 
-  map.flyTo([item.coordinates.lat, item.coordinates.lng], 16, {
+  const zoomLevel = activeTypeTitle === "Food & Dining" ? 19 : 16;
+
+  map.flyTo([item.coordinates.lat, item.coordinates.lng], zoomLevel, {
     duration: 1.5,
   });
 
